@@ -331,7 +331,7 @@ GPT 에게 넘기는 주문서입니다. 따로 문서를 만들지 않습니다
 **방향 질문 답 (사용자, 2026-10-14)** — Claude 가 묻고 사용자가 답한 것. 위 7·9·10 에 옮긴 것 말고:
 - 지루한 곳 — 「아직 모르겠음」 → **실제 폰 시험이 먼저.**
 - 한 판 길이 — 문항 15개 그대로. 대신 **문항 표와 유형으로 가는 길을 구글 시트로 보고 싶다** →
-  [동네 한 바퀴 — 문항·유형 맵핑](https://docs.google.com/spreadsheets/d/1NYumHNwBABhonYGJiEjVbpq4odY_QkZWmfUerGnsS70/edit)
+  [동네 한 바퀴 — 문항·유형 맵핑](https://docs.google.com/spreadsheets/d/1kTOG-xox2DnWhKgSEoAqL5mN2FrDR0fO9Q5U3Ih1Xno/edit)
   (사용자 개인 드라이브, 비공개, 10-14). 탭: 문항 표(「고칠 점」 칸) · 판정 해 보기(대답 1~6 → 축 점수 → 유형, `score.ts` 와 같은 식 —
   예시 답으로 −4·44·−20 → 연구원, 게임과 같음을 확인) · 대답 → 점수 · 유형. **시트는 보기용 사본이다 — 원본은 `content.ts`.**
   문구를 고치면 시트도 다시 만든다(Claude 가 `content.ts` 에서 뽑아 올림).
